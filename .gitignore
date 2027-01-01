@@ -1,0 +1,15 @@
+# System files
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+.vscode/
+.streamlit/secrets.toml
+
+# Data and Cache
+data/*.json
+reports/*.html
+briefing.html
