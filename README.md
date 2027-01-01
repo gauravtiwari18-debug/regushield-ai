@@ -5,8 +5,8 @@ Automated daily Indian regulatory news tracking for RBI, SEBI, MeitY, MCA, CBIC,
 ## Setup Instructions
 
 1.  **Clone the repository:**
-    `git clone <repository-url>`
-    `cd Market-research-bot`
+    `git clone https://github.com/gauravtiwari18-debug/regushield-ai.git`
+    `cd regushield-ai`
 
 2.  **Environment Setup:**
     Create a virtual environment and install dependencies:
